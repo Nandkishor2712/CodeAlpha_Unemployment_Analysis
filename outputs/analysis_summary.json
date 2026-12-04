@@ -1,0 +1,316 @@
+{
+  "cleaning": {
+    "raw_rows": 768,
+    "blank_rows_removed": 28,
+    "duplicate_rows_removed": 0,
+    "clean_rows": 740,
+    "missing_after_cleaning": {
+      "Region": 0,
+      "Date": 0,
+      "Frequency": 0,
+      "Unemployment_Rate": 0,
+      "Employed": 0,
+      "Labour_Participation_Rate": 0,
+      "Area": 0,
+      "Year": 0,
+      "Month": 0,
+      "Month_Name": 0,
+      "YearMonth": 0,
+      "Period": 0,
+      "Covid_Phase": 0
+    },
+    "date_range": {
+      "start": "2019-05-31",
+      "end": "2020-06-30",
+      "unique_months": 14
+    },
+    "regions_count": 28,
+    "area_counts": {
+      "Urban": 381,
+      "Rural": 359
+    }
+  },
+  "statistics": {
+    "overall_mean_unemployment_rate": 11.79,
+    "precovid_mean_unemployment_rate": 9.51,
+    "covid_period_mean_unemployment_rate": 17.77,
+    "lockdown_peak_mean_unemployment_rate": 24.26,
+    "welch_t_test_covid_vs_precovid_unemp": {
+      "t_statistic": 7.5168,
+      "p_value": 1.100391298470499e-12
+    },
+    "mann_whitney_covid_vs_precovid_unemp": {
+      "u_statistic": 74367.0,
+      "p_value": 1.7368776821613642e-14
+    },
+    "precovid_mean_lpr": 43.89,
+    "lockdown_peak_mean_lpr": 36.82,
+    "welch_t_test_peak_vs_precovid_lpr": {
+      "t_statistic": -8.1977,
+      "p_value": 1.555917754268716e-13
+    },
+    "yoy_may_june_comparison": [
+      {
+        "Year": 2019,
+        "Month_Name": "Jun",
+        "Mean_Unemployment_Rate": 9.3,
+        "Mean_LPR": 43.75,
+        "Total_Employed": 397366645.0
+      },
+      {
+        "Year": 2019,
+        "Month_Name": "May",
+        "Mean_Unemployment_Rate": 8.87,
+        "Mean_LPR": 43.9,
+        "Total_Employed": 400148016.0
+      },
+      {
+        "Year": 2020,
+        "Month_Name": "Jun",
+        "Mean_Unemployment_Rate": 11.9,
+        "Mean_LPR": 40.55,
+        "Total_Employed": 369350433.0
+      },
+      {
+        "Year": 2020,
+        "Month_Name": "May",
+        "Mean_Unemployment_Rate": 24.88,
+        "Mean_LPR": 38.5,
+        "Total_Employed": 299847514.0
+      }
+    ],
+    "precovid_seasonal_by_area": [
+      {
+        "Month": 1,
+        "Month_Name": "Jan",
+        "Area": "Rural",
+        "Unemployment_Rate": 7.84
+      },
+      {
+        "Month": 1,
+        "Month_Name": "Jan",
+        "Area": "Urban",
+        "Unemployment_Rate": 11.98
+      },
+      {
+        "Month": 2,
+        "Month_Name": "Feb",
+        "Area": "Rural",
+        "Unemployment_Rate": 8.75
+      },
+      {
+        "Month": 2,
+        "Month_Name": "Feb",
+        "Area": "Urban",
+        "Unemployment_Rate": 11.13
+      },
+      {
+        "Month": 5,
+        "Month_Name": "May",
+        "Area": "Rural",
+        "Unemployment_Rate": 7.07
+      },
+      {
+        "Month": 5,
+        "Month_Name": "May",
+        "Area": "Urban",
+        "Unemployment_Rate": 10.55
+      },
+      {
+        "Month": 6,
+        "Month_Name": "Jun",
+        "Area": "Rural",
+        "Unemployment_Rate": 8.2
+      },
+      {
+        "Month": 6,
+        "Month_Name": "Jun",
+        "Area": "Urban",
+        "Unemployment_Rate": 10.33
+      },
+      {
+        "Month": 7,
+        "Month_Name": "Jul",
+        "Area": "Rural",
+        "Unemployment_Rate": 7.74
+      },
+      {
+        "Month": 7,
+        "Month_Name": "Jul",
+        "Area": "Urban",
+        "Unemployment_Rate": 10.23
+      },
+      {
+        "Month": 8,
+        "Month_Name": "Aug",
+        "Area": "Rural",
+        "Unemployment_Rate": 8.5
+      },
+      {
+        "Month": 8,
+        "Month_Name": "Aug",
+        "Area": "Urban",
+        "Unemployment_Rate": 10.73
+      },
+      {
+        "Month": 9,
+        "Month_Name": "Sep",
+        "Area": "Rural",
+        "Unemployment_Rate": 7.04
+      },
+      {
+        "Month": 9,
+        "Month_Name": "Sep",
+        "Area": "Urban",
+        "Unemployment_Rate": 10.92
+      },
+      {
+        "Month": 10,
+        "Month_Name": "Oct",
+        "Area": "Rural",
+        "Unemployment_Rate": 9.05
+      },
+      {
+        "Month": 10,
+        "Month_Name": "Oct",
+        "Area": "Urban",
+        "Unemployment_Rate": 10.72
+      },
+      {
+        "Month": 11,
+        "Month_Name": "Nov",
+        "Area": "Rural",
+        "Unemployment_Rate": 8.43
+      },
+      {
+        "Month": 11,
+        "Month_Name": "Nov",
+        "Area": "Urban",
+        "Unemployment_Rate": 11.25
+      },
+      {
+        "Month": 12,
+        "Month_Name": "Dec",
+        "Area": "Rural",
+        "Unemployment_Rate": 8.23
+      },
+      {
+        "Month": 12,
+        "Month_Name": "Dec",
+        "Area": "Urban",
+        "Unemployment_Rate": 10.63
+      }
+    ]
+  },
+  "area_period_summary": [
+    {
+      "Area": "Rural",
+      "Period": "Covid-19 (Mar-Jun 2020)",
+      "Mean_Unemployment_Rate": 16.18,
+      "Median_Unemployment_Rate": 12.5,
+      "Max_Unemployment_Rate": 74.51,
+      "Mean_LPR": 41.58,
+      "Mean_Employed": 9299948.99,
+      "Records": 99
+    },
+    {
+      "Area": "Rural",
+      "Period": "Pre-Covid (May 2019-Feb 2020)",
+      "Mean_Unemployment_Rate": 8.09,
+      "Median_Unemployment_Rate": 5.79,
+      "Max_Unemployment_Rate": 31.91,
+      "Mean_LPR": 45.56,
+      "Mean_Employed": 10532842.78,
+      "Records": 260
+    },
+    {
+      "Area": "Urban",
+      "Period": "Covid-19 (Mar-Jun 2020)",
+      "Mean_Unemployment_Rate": 19.28,
+      "Median_Unemployment_Rate": 15.22,
+      "Max_Unemployment_Rate": 76.74,
+      "Mean_LPR": 37.21,
+      "Mean_Employed": 3893471.72,
+      "Records": 105
+    },
+    {
+      "Area": "Urban",
+      "Period": "Pre-Covid (May 2019-Feb 2020)",
+      "Mean_Unemployment_Rate": 10.84,
+      "Median_Unemployment_Rate": 7.88,
+      "Max_Unemployment_Rate": 34.69,
+      "Mean_LPR": 42.31,
+      "Mean_Employed": 4576999.33,
+      "Records": 276
+    }
+  ],
+  "top_5_lockdown_surge_regions": [
+    {
+      "Region": "Puducherry",
+      "PreCovid_Unemp": 1.59,
+      "Lockdown_Peak_Unemp": 75.42,
+      "Unemp_Surge_pp": 73.82,
+      "June2020_Unemp": 4.55
+    },
+    {
+      "Region": "Jharkhand",
+      "PreCovid_Unemp": 14.28,
+      "Lockdown_Peak_Unemp": 57.12,
+      "Unemp_Surge_pp": 42.84,
+      "June2020_Unemp": 20.45
+    },
+    {
+      "Region": "Tamil Nadu",
+      "PreCovid_Unemp": 2.84,
+      "Lockdown_Peak_Unemp": 40.85,
+      "Unemp_Surge_pp": 38.02,
+      "June2020_Unemp": 13.5
+    },
+    {
+      "Region": "Bihar",
+      "PreCovid_Unemp": 13.83,
+      "Lockdown_Peak_Unemp": 47.25,
+      "Unemp_Surge_pp": 33.41,
+      "June2020_Unemp": 16.47
+    },
+    {
+      "Region": "Karnataka",
+      "PreCovid_Unemp": 3.23,
+      "Lockdown_Peak_Unemp": 24.47,
+      "Unemp_Surge_pp": 21.24,
+      "June2020_Unemp": 8.52
+    }
+  ],
+  "top_5_chronic_precovid_unemployment_regions": [
+    {
+      "Region": "Tripura",
+      "PreCovid_Unemp": 29.01,
+      "Lockdown_Peak_Unemp": 27.5,
+      "June2020_Unemp": 23.16
+    },
+    {
+      "Region": "Haryana",
+      "PreCovid_Unemp": 22.94,
+      "Lockdown_Peak_Unemp": 40.3,
+      "June2020_Unemp": 32.49
+    },
+    {
+      "Region": "Himachal Pradesh",
+      "PreCovid_Unemp": 19.13,
+      "Lockdown_Peak_Unemp": 20.12,
+      "June2020_Unemp": 5.96
+    },
+    {
+      "Region": "Jammu & Kashmir",
+      "PreCovid_Unemp": 17.22,
+      "Lockdown_Peak_Unemp": 7.59,
+      "June2020_Unemp": 18.97
+    },
+    {
+      "Region": "Chandigarh",
+      "PreCovid_Unemp": 16.32,
+      "Lockdown_Peak_Unemp": NaN,
+      "June2020_Unemp": 7.22
+    }
+  ]
+}
